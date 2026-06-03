@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Help Center Assistant Prototype</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="workspace" aria-label="Help center assistant">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">Prototype</p>
+            <h1>Status System Assistant</h1>
+          </div>
+          <span class="mode-pill" id="modePill">local search</span>
+        </header>
+
+        <form class="question-form" id="questionForm">
+          <label for="question">User question</label>
+          <div class="input-row">
+            <input
+              id="question"
+              name="question"
+              type="text"
+              autocomplete="off"
+              placeholder="For example: why did my bonus not increase my status?"
+            />
+            <button type="submit">Ask</button>
+          </div>
+        </form>
+
+        <section class="answer-panel" aria-live="polite">
+          <div class="answer-header">
+            <h2>Answer</h2>
+            <button class="ghost-button" type="button" id="sampleButton">Sample question</button>
+          </div>
+          <div class="answer" id="answer">
+            Ask a question, and the prototype will find relevant help-center articles.
+          </div>
+        </section>
+
+        <section class="sources-panel">
+          <h2>Retrieved sources</h2>
+          <div class="sources" id="sources">
+            <p class="empty">No sources to show yet.</p>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
